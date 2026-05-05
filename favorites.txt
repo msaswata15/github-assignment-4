@@ -2,3 +2,8 @@ Foods:
 - biryani
 - mutton
 - noodles
+
+Movies:
+- sholay
+- up
+- dhurandhar 2
